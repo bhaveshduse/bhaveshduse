@@ -61,11 +61,14 @@ Building scalable systems, crafting AI-powered applications, and solving complex
 
 
 ---
-
 ### 📊 GitHub Stats:
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhaveshduse&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=bhaveshduse&theme=dark&hide_border=false)<br/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=bhaveshduse&theme=dark&hide_border=false)](https://git.io/streak-stats)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bhaveshduse&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=bhaveshduse&color=blueviolet&style=flat-square)
 
 ---
 
